@@ -6,4 +6,4 @@
 <img src="https://github.com/TheRensei/godot_spicyparticlesystem/blob/main/.images/Newnode.png">
 
 > [!NOTE]  
-> (Optional) Clone repository and open the project in Godot 4.2+, check out included examples!
+> (Optional) Clone repository and open the project in Godot 4.2+, check out included [examples](https://github.com/TheRensei/godot_spicyparticlesystem/tree/main/examples)!
